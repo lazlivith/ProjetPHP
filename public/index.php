@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 session_start();
 
-// Autoloader (à remplacer par un autoloader PSR-4 complet si possible)
+// Autoloader 
 spl_autoload_register(function ($class) {
     $prefix = 'App\\';
     $base_dir = __DIR__ . '/../app/';
